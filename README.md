@@ -4,6 +4,8 @@ Started Tue 8 Sep 2026 as a private tool. This public copy was cleaned up and pu
 
 battery-siren-af plays a siren once when a Mac laptop's battery drops below 10% and it is not on AC power. It is for people who miss the built-in low battery notice, for example while working full screen.
 
+![A battery falling to 9% sets off the siren once, charging makes it ready again, and muting keeps it quiet.](docs/demo.svg)
+
 ## Requirements
 
 - A Mac laptop with a user logged in.
